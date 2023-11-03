@@ -1,0 +1,2 @@
+<img src="https://github.com/BFGriffith/BFGriffith/blob/master/images/Sisyphus_thicc_1974.png" align="right" height="150px" width="auto" alt="Sisyphus thicc 1974"><h3 align="left">Seeking more extensive inspiration?</h3>
+<a align="left" href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">Check out this curated list of exceptionally clever／interesting GitHub profile README.md examples for even more ideas!</a>
